@@ -1,4 +1,4 @@
-El script `codigo/01_limpieza.R` lee los datos crudos (`data/crudos/`), los controla, corrige los problemas encontrados, los ordena, agrega algunas variables y guarda la versión limpia en `data/datos_limpios/`.
+El script `codigo/02_limpieza.R` lee los datos crudos (`data/datos_crudos/`), los controla, corrige los problemas encontrados, los ordena, agrega algunas variables y guarda la versión limpia en `data/datos_limpios/`.
 
 ### Conclusión: los datos necesitaron algunas correcciones
 

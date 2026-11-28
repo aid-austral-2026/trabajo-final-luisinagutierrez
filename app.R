@@ -22,7 +22,8 @@ estados_geo <- spData::us_states |>
   st_transform(4326) |>
   mutate(estado = as.character(NAME), nombre = estado) |>
   select(estado, nombre)
-source("codigo/01_limpieza.R", encoding = "UTF-8")
+
+source("codigo/02_limpieza.R", encoding = "UTF-8")
 source("codigo/funciones.R", encoding = "UTF-8", local = TRUE)
 source("codigo/ui.R", encoding = "UTF-8", local = TRUE)
 source("codigo/server.R", encoding = "UTF-8", local = TRUE)

@@ -2,7 +2,7 @@ library(readr)
 library(dplyr)
 library(tibble)
 
-ruta_crudos <- "data/crudos/Healthcare_Providers.csv"
+ruta_crudos <- "data/datos_crudos/Healthcare_Providers.csv"
 dir_salida <- "data/datos_limpios"
 dir.create(dir_salida, showWarnings = FALSE, recursive = TRUE)
 
