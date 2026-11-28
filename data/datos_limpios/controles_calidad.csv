@@ -1,0 +1,17 @@
+control,tipo,casos
+Celdas numéricas con coma de miles (corregidas),Corrección,12961
+Credenciales con puntos o espacios unificadas (de 1.854 a 1.145 grafías),Corrección,47650
+Códigos postales con ceros iniciales perdidos (se eliminó la columna),Corrección,9065
+Estados con abreviatura reemplazada por el nombre completo,Corrección,99994
+Códigos de estado sin nombre asignado (se conservaron como venían),Control,0
+Valores faltantes en variables numéricas,Control,0
+Filas duplicadas,Control,0
+"Filas con el mismo proveedor, servicio y lugar",Control,0
+Valores menores o iguales a 0 en cantidades y montos,Control,0
+Género faltante (todas son organizaciones),Observación,4254
+Credencial faltante,Observación,7209
+Pago promedio mayor que el monto permitido,Observación,369
+Pago promedio mayor que el monto facturado,Observación,7
+Registros fuera de Estados Unidos (eliminados),Corrección,6
+Proveedores que no participan en Medicare,Observación,31
+Registros con más de 10.000 servicios,Observación,279
